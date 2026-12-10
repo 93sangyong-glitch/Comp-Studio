@@ -1,0 +1,24 @@
+{
+  "name": "해외 경쟁법 스튜디오",
+  "short_name": "COMP",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101F3C",
+  "theme_color": "#101F3C",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "apple-touch-icon-512.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
