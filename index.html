@@ -6,7 +6,7 @@
 <title>🌐 해외 경쟁법 스튜디오</title>
 <meta name="theme-color" content="#F6F6F7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0F0F12" media="(prefers-color-scheme: dark)">
-<meta name="description" content="해외 경쟁법 스튜디오 — 15개 관할 교과서(EU·미국·독일·영국·프랑스·일본·중국·대만·호주·인도·캐나다·싱가포르·브라질·인도네시아·베트남)와 스페셜 6도구. 법제 OS 지도, 횡단 비교, 케이스 시뮬레이터, 소송·법원, 거짓 친구, 2026 레이더. 점선 밑줄 용어를 누르면 부연설명이 뜹니다.">
+<meta name="description" content="해외 경쟁법 스튜디오 — 맨 앞 개관 탭에서 세 가지 집행 모델, 15개 관할의 법제 마일스톤과 비교표, 다국적 실무 체크리스트를 봅니다. 15개 관할 교과서(EU·미국·독일·영국·프랑스·일본·중국·대만·호주·인도·캐나다·싱가포르·브라질·인도네시아·베트남)와 스페셜 6도구. 법제 OS 지도, 횡단 비교, 케이스 시뮬레이터, 소송·법원, 거짓 친구, 2026 레이더. 점선 밑줄 용어를 누르면 부연설명이 뜹니다.">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 <link rel="icon" type="image/png" href="apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
@@ -868,6 +868,92 @@ table.data td:first-child{font-weight:600;color:var(--text-primary)}
 .toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
 @media (min-width:768px){ .toast{bottom:calc(26px + var(--safe-b))} }
 
+/* ── 00. 개관 — 표지·모델·마일스톤·체크리스트 ─────────────── */
+.intro-hero{text-align:center;padding:26px 18px 18px;background:linear-gradient(180deg,var(--accent-tint),var(--bg-surface) 66%);border:.5px solid var(--accent-line)}
+.intro-hero .ih-eyebrow{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:11.5px;letter-spacing:.16em;color:var(--accent-ink);font-weight:600}
+.intro-hero .ih-eyebrow .dot{width:5px;height:5px;border-radius:50%;background:var(--accent)}
+.intro-hero h1{font-size:34px;line-height:1.2;letter-spacing:-.05em;font-weight:800;color:var(--text-primary);margin:6px 0 2px}
+.intro-hero .ih-en{font-family:var(--mono);font-size:12px;letter-spacing:.02em;color:var(--text-muted)}
+.intro-hero .ih-dek{margin:10px auto 0;max-width:30em;font-size:14.6px;line-height:1.62;color:var(--text-body)}
+.ih-stats{display:flex;flex-wrap:wrap;justify-content:center;gap:5px;margin-top:13px}
+.ih-stats span{display:inline-flex;align-items:center;padding:4px 9px;border-radius:var(--r-chip);background:var(--bg-surface);box-shadow:var(--shadow-card);font-size:12px;color:var(--text-muted)}
+.ih-jump{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:14px}
+.ih-jump button{min-height:36px;padding:0 12px;border-radius:var(--r-chip);background:var(--bg-surface);box-shadow:var(--shadow-card);font-size:13.5px;font-weight:650;color:var(--text-body)}
+.ih-jump button b{font-family:var(--mono);color:var(--accent-ink);margin-right:5px;font-size:12.5px}
+.ih-jump button:active{transform:scale(.97)}
+.iv-sec{margin-top:26px;scroll-margin-top:84px}
+.iv-h{display:flex;align-items:baseline;gap:9px;font-size:18.6px;line-height:1.4;font-weight:780;letter-spacing:-.03em;color:var(--text-primary);margin:0 0 12px;padding:0 2px}
+.iv-h .no{font-family:var(--mono);font-size:13px;color:var(--accent-ink);font-weight:700}
+.iv-lbl{font-weight:650;color:var(--text-muted);margin:20px 2px 6px;letter-spacing:.02em}
+.intro-tbl td.iv-jn{white-space:nowrap;font-weight:700;color:var(--text-primary)}
+.models{display:grid;gap:10px;margin-top:16px}
+@media(min-width:760px){.models{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.model{background:var(--bg-surface);border-radius:var(--r-card);box-shadow:var(--shadow-card);padding:16px 16px 14px;min-width:0;border-top:3px solid var(--hairline-strong)}
+.model.m-jud{border-top-color:var(--info)}
+.model.m-adm{border-top-color:var(--accent)}
+.model.m-tri{border-top-color:var(--ok)}
+.model .iv-mt{font-size:12px;letter-spacing:.08em;font-weight:700;color:var(--text-muted)}
+.model .iv-mw{font-size:12.8px;line-height:1.5;color:var(--accent-ink);font-weight:600;margin-top:2px}
+.model .iv-ml{font-size:14.6px;line-height:1.6;font-weight:700;color:var(--text-primary);margin:8px 0 10px;letter-spacing:-.02em;text-align:justify;word-break:keep-all;overflow-wrap:anywhere}
+.model .iv-mf{margin:0}
+.model .iv-mr{display:grid;grid-template-columns:52px minmax(0,1fr);gap:8px;padding:6px 0;border-top:.5px solid var(--hairline)}
+.model .iv-mr:first-child{border-top:0}
+.model .iv-mr dt{font-size:11.6px;font-weight:700;color:var(--text-muted);letter-spacing:.02em;padding-top:2px}
+.model .iv-mr dd{margin:0;font-size:13.4px;line-height:1.55;color:var(--text-body);text-align:justify;word-break:keep-all;overflow-wrap:anywhere}
+.model .iv-mn{margin-top:10px;font-size:12.8px;line-height:1.55;color:var(--text-muted);text-align:justify;word-break:keep-all;overflow-wrap:anywhere;padding-top:9px;border-top:.5px dashed var(--hairline-strong)}
+.iv-notes{margin:0;padding-left:18px}
+.iv-notes li{font-size:13.6px;line-height:1.66;margin:6px 0;color:var(--text-body);text-align:justify;word-break:keep-all;overflow-wrap:anywhere}
+.jurcard{margin-top:12px}
+.jurcard .iv-jh{display:flex;align-items:center;gap:10px;margin-bottom:9px}
+.jurcard .iv-fl{font-size:25px;line-height:1;flex:0 0 auto}
+.jurcard .iv-jx{min-width:0;flex:1}
+.jurcard .iv-jx h3{font-size:17.6px;font-weight:780;letter-spacing:-.03em;color:var(--text-primary);line-height:1.3}
+.jurcard .iv-jx span{display:block;font-family:var(--mono);font-size:11.4px;letter-spacing:.03em;color:var(--text-muted);margin-top:1px}
+.iv-jm{flex:0 0 auto;font-size:11px;font-weight:700;letter-spacing:.01em;padding:4px 7px;border-radius:7px;color:var(--text-muted);background:var(--bg-subtle);white-space:nowrap}
+.iv-jm.m-jud{color:var(--info-ink);background:var(--info-tint)}
+.iv-jm.m-adm{color:var(--accent-ink);background:var(--accent-tint)}
+.iv-jm.m-tri{color:var(--ok-ink);background:var(--ok-tint)}
+.jurcard .iv-jone{font-size:14.6px;line-height:1.68;color:var(--text-body);font-weight:600;text-align:justify;word-break:keep-all;overflow-wrap:anywhere}
+.iv-jfact{margin:10px 0 2px;padding:10px 12px;background:var(--bg-subtle);border-radius:var(--r-inner)}
+.iv-jfact>div{display:grid;grid-template-columns:58px minmax(0,1fr);gap:8px;padding:3px 0}
+.iv-jfact dt{font-size:11.6px;font-weight:700;color:var(--text-muted);letter-spacing:.02em;padding-top:2px}
+.iv-jfact dd{margin:0;font-size:13px;line-height:1.55;color:var(--text-body);word-break:keep-all;overflow-wrap:anywhere}
+.iv-jlbl{margin:14px 0 4px}
+.iv-ms{list-style:none;margin:0;padding:0}
+.iv-ms li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:10px;padding:6px 0;border-top:.5px solid var(--hairline)}
+.iv-ms li:first-child{border-top:0}
+.iv-ms .iv-y{font-family:var(--mono);font-size:12px;font-weight:700;color:var(--accent-ink);letter-spacing:.01em;padding-top:2px}
+.iv-ms .iv-x{font-size:13.6px;line-height:1.58;color:var(--text-body);text-align:justify;word-break:keep-all;overflow-wrap:anywhere}
+.iv-jfeat{margin:0;padding-left:17px}
+.iv-jfeat li{font-size:13.6px;line-height:1.66;margin:5px 0;color:var(--text-body);text-align:justify;word-break:keep-all;overflow-wrap:anywhere}
+.jurcard .iv-jgo{margin-top:12px;width:100%}
+.chkcard{margin-top:12px}
+.chkcard .iv-ch{display:flex;gap:10px;align-items:flex-start;margin-bottom:10px;background:none;padding:0;box-shadow:none;border:0}
+.chkcard .iv-ce{font-size:20px;line-height:1.2}
+.chkcard .iv-ch h3{font-size:16.8px;font-weight:760;letter-spacing:-.02em;color:var(--text-primary);line-height:1.35}
+.chkcard .iv-ch p{font-size:13.4px;line-height:1.55;color:var(--text-muted);margin-top:3px}
+.iv-chk{list-style:none;margin:0;padding:0;counter-reset:ivchk}
+.iv-chk li{position:relative;padding:9px 0 9px 26px;border-top:.5px solid var(--hairline);font-size:13.8px;line-height:1.7;color:var(--text-body);text-align:justify;word-break:keep-all;overflow-wrap:anywhere}
+.iv-chk li:first-child{border-top:0}
+.iv-chk li::before{counter-increment:ivchk;content:counter(ivchk);position:absolute;left:0;top:10px;width:18px;height:18px;border-radius:6px;background:var(--accent-tint);color:var(--accent-ink);font-family:var(--mono);font-size:10.5px;font-weight:700;display:grid;place-items:center}
+.iv-next{margin-top:22px}
+.iv-foot{margin-top:12px;line-height:1.6}
+
+/* 개관 비교표 — 좁은 화면에서도 표로 유지(가로 스크롤, 첫 열 고정) */
+@media (max-width:767px){
+  .tbl-wrap.iv-mwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  table.data.intro-tbl{display:table;min-width:880px}
+  table.data.intro-tbl thead{display:table-header-group}
+  table.data.intro-tbl tbody{display:table-row-group}
+  table.data.intro-tbl tr{display:table-row;background:none;padding:0;margin:0;border-radius:0}
+  table.data.intro-tbl th,table.data.intro-tbl td{display:table-cell;padding:8px 9px;border-bottom:.5px solid var(--hairline);font-size:12.8px;line-height:1.5;vertical-align:top}
+  table.data.intro-tbl th{background:var(--bg-subtle);font-size:11.8px;white-space:nowrap}
+  table.data.intro-tbl td::before{display:none}
+  table.data.intro-tbl td:first-child{position:sticky;left:0;z-index:2;background:var(--bg-surface);margin:0;padding:8px 9px;font-size:13px;white-space:nowrap;border-bottom:.5px solid var(--hairline);box-shadow:1px 0 0 var(--hairline)}
+  table.data.intro-tbl td.iv-jn{white-space:nowrap}
+  .tblhint{display:block;font-family:var(--mono);font-size:11.5px;color:var(--text-muted);margin:-8px 2px 12px}
+}
+
 </style>
 </head>
 <body>
@@ -891,7 +977,7 @@ table.data td:first-child{font-weight:600;color:var(--text-primary)}
 <main id="stage" class="shell"></main>
 
 <footer class="foot">
-  <b>기준일 2026-12-09.</b> 교과서 15권은 장·절·표·판례를 그대로 옮겨 실었고, 실무 도구의 수치는 분모·시행일과 함께 읽도록 만들었습니다. 미시행 개정안은 “개정안”으로 표시했습니다. 저장·읽음 체크·메모·형광펜은 이 기기에 저장되며 다른 기기와 동기화되지 않습니다. 외부 요청 없이 도는 단일 파일입니다. 본문의 점선 밑줄(예: <span class="gl demo">SIEC</span>)을 누르면 원어·뜻·한국법 비교가 뜹니다.
+  <b>기준일 2026-12-09.</b> 개관은 15권과 도구 6종을 한 장에 모은 지도이고, 교과서 15권은 장·절·표·판례를 그대로 옮겨 실었으며, 실무 도구의 수치는 분모·시행일과 함께 읽도록 만들었습니다. 미시행 개정안은 “개정안”으로 표시했습니다. 저장·읽음 체크·메모·형광펜은 이 기기에 저장되며 다른 기기와 동기화되지 않습니다. 외부 요청 없이 도는 단일 파일입니다. 본문의 점선 밑줄(예: <span class="gl demo">SIEC</span>)을 누르면 원어·뜻·한국법 비교가 뜹니다.
 </footer>
 
 <div class="thumbwrap" aria-hidden="true"></div>
@@ -2527,6 +2613,434 @@ window.__CAB = {
 
 </script>
 <script>
+/* ── 개관(00) — 글로벌 경쟁법 마일스톤 · 법제 비교 ─────────────────
+   기준일 2026-12-09. 수치는 법정 상한이며 실제 부과액·선고율은 산정 지침과
+   사건에 따라 달라진다. 각 관할 카드의 연혁은 해당 교과서의 연혁 절과
+   맞추어 썼고, 2026년 개정·시행일은 교과서 본문의 날짜를 그대로 옮겼다. */
+window.CLS_INTRO = {
+  title: '개관',
+  en: 'Overview',
+  dek: '세 모델, 열다섯 관할, 그리고 다국적 사건의 체크리스트. 조문을 외우기 전에 누가 판단하고 누가 제재하는지부터 놓습니다.',
+  stats: ['15개 관할 교과서', '3개 집행 모델', '5개 비교축', '기준일 2026-12-09'],
+  sections: [
+    { id: 'iv-1', no: 'Ⅰ', name: '세 가지 모델' },
+    { id: 'iv-2', no: 'Ⅱ', name: '관할별 마일스톤' },
+    { id: 'iv-3', no: 'Ⅲ', name: '실무 체크리스트' }
+  ],
+
+  models: [
+    {
+      k: 'jud', tag: '사법집행형', who: '미국',
+      line: '행정기관은 원고, 최종 판단은 배심원과 법원.',
+      rows: [
+        ['판단자', '법원·배심원 (행정기관은 기소·소송의 당사자)'],
+        ['제재', '형사 벌금·3배 배상·화해금. 행정 과징금 없음'],
+        ['강점', '증거개시·옵트아웃 집단소송으로 사적 집행이 강하다'],
+        ['약점', '배심과 합리의 원칙 때문에 결과 예측이 어렵다']
+      ],
+      note: '“미국은 과징금이 얼마인가”라는 질문 자체가 틀린 질문이 된다. 화해금과 배상 노출액을 본다.'
+    },
+    {
+      k: 'adm', tag: '행정집행형', who: 'EU·한국·일본·독일·프랑스·중국·대만·인도·브라질·인도네시아·베트남',
+      line: '독립 행정위원회가 처분하고, 법원은 취소심사를 한다.',
+      rows: [
+        ['판단자', '경쟁당국·독립 합의제 위원회 (법원은 사후 심사)'],
+        ['제재', '매출 비율 과징금·시정명령·확약·화해'],
+        ['강점', '전문성·일관성, 사건 선택 재량, 감면·확약의 도구'],
+        ['약점', '사법심사에서 증거·절차가 무너지면 과징금이 취소된다']
+      ],
+      note: '같은 행정형이라도 독일·프랑스는 불복이 일반법원·항소법원으로 가고, 일본은 심판절차를 없애 법원으로 직행한다.'
+    },
+    {
+      k: 'tri', tag: '이원·재판소형', who: '영국·호주·캐나다·싱가포르',
+      line: '조사하는 자와 심판하는 자가 다르다.',
+      rows: [
+        ['판단자', '독립 재판소 또는 법원 (CAT·경쟁심판소·연방법원)'],
+        ['제재', '과징금(심판소·법원)·사적 청구·집단소송'],
+        ['강점', '사실심 전면 재심리, 사적 집행과의 결합'],
+        ['약점', '절차가 길고 비용이 크며, 기관 간 역할 충돌이 생긴다']
+      ],
+      note: '캐나다 경쟁국은 과징금을 매기지 못하고, 호주 ACCC는 원고이며, 영국 CAT는 항소법원이 아니라 사실심 재판소다. 싱가포르는 CCCS가 처분하고 CAB가 항소를 받는다.'
+    }
+  ],
+
+  table: {
+    head: ['관할', '근거법 (제정)', '집행기관', '과징금 상한', '형사처벌', '사내변호사 특권'],
+    rows: [
+      ['🇪🇺 EU', 'TFEU 101·102 (1957)', '집행위 DG COMP·ECN', '전 세계 매출 10%', '없음 (회원국법)', '외부만 · 사내 ✗'],
+      ['🇺🇸 미국', '셔먼법 (1890)', 'DOJ·FTC·주 법무장관', '없음 (형사 벌금 $1억)', '개인 10년·$100만', '인정 (사내 포함)'],
+      ['🇩🇪 독일', 'GWB (1957)', '연방·주 카르텔청', '그룹 매출 10% (§81c)', '입찰담합 5년 (§298 StGB)', '✗'],
+      ['🇬🇧 영국', 'CA98 (1998)', 'CMA·CAT', '전 세계 매출 10%', '개인 5년 (카르텔죄)', '인정 (사내 포함)'],
+      ['🇫🇷 프랑스', '상법전 L.420 (1986)', '경쟁청·DGCCRF', '전 세계 매출 10%', '개인 4년·€7.5만', '2027년부터 제한적'],
+      ['🇯🇵 일본', '독금법 (1947)', '공정거래위원회', '판매액 10% (스마트폰법 20/30%)', '개인 3년·법인 5억 엔', '✗ (판별절차뿐)'],
+      ['🇨🇳 중국', '반독점법 (2007)', 'SAMR', '전년도 매출 10% (최대 50%)', '없음 (개인 벌금 100만 위안)', '✗'],
+      ['🇹🇼 대만', '공평교역법 (1991)', '공평거래위원회', '영업수익 10%', '시정명령 불이행 시 3년', '✗'],
+      ['🇦🇺 호주', 'CCA (1974→2010)', 'ACCC·CDPP·경쟁심판소', 'A$1억·이익 3배·매출 30%', '개인 10년·법인 벌금', '인정 (사내 포함)'],
+      ['🇮🇳 인도', '경쟁법 (2002)', 'CCI·NCLAT', '평균 매출 10% (지침 30% 출발)', '없음 (명령 불이행 3년)', '제한적'],
+      ['🇨🇦 캐나다', '경쟁법 (1889→1985)', '경쟁국·경쟁심판소', '카르텔 상한 없음·AMP C$2,500만', '개인 14년', '인정 (사내 포함)'],
+      ['🇸🇬 싱가포르', '경쟁법 (2004)', 'CCCS·CAB', '싱가포르 매출 10%', '없음', '인정 (사내 사안별)'],
+      ['🇧🇷 브라질', 'Lei 12.529 (2011)', 'CADE', '사업분야 매출 20%', '개인 2~5년', '제한적 (사내 ✗)'],
+      ['🇮🇩 인도네시아', 'UU 5/1999 (1999)', 'KPPU·상사법원', '순이익 50% 또는 매출 10%', '법원 벌금 Rp25~1,000억', '✗'],
+      ['🇻🇳 베트남', '경쟁법 (2018)', 'VCC·인민법원', '관련시장 매출 10%', '형법 §217 개인 5년', '✗']
+    ]
+  },
+
+  notes: [
+    '과징금은 **법정 상한**입니다. 실제 부과액은 관할마다 다른 산정 지침(관련매출·심각성·가중감경)을 거치므로, 상한만 비교하면 결론이 뒤집힙니다.',
+    '형사처벌은 **법정형**이고, 실제 기소·선고 빈도는 별개입니다. 영국 카르텔죄(5년)는 2014년 이후 유죄 선고가 0건이고, 일본의 개인 실형도 드뭅니다.',
+    '특권의 ✗는 **조사 단계에서 사내변호사 문서를 특권으로 막을 수 없다**는 뜻입니다. 소송 단계의 변호사 비밀유지 의무와는 다른 층입니다.',
+    '제정연도는 실체 규범의 출발점입니다. EU는 로마조약(1957), 영국은 CA98(1998), 호주는 무역관행법(1974)·경쟁소비자법(2010)을 기준으로 삼았고, 결합규정과 개정 연도는 각 관할 카드에 적었습니다.'
+  ],
+
+  jurs: [
+    {
+      id: 'eu', model: 'adm', modelTag: '행정집행 · 초국가',
+      one: '조약이 실체 기준을 정하고, 초국가 행정이 처분하며, 초국가 법원이 심사한다. 형사는 회원국 몫이다.',
+      law: 'TFEU 제101·102조 · 결합규정 (EC) 139/2004 · DMA 2022/1925 · FSR 2022/2560',
+      agency: '집행위원회 경쟁총국(DG COMP) + 회원국 경쟁당국(ECN)',
+      ms: [
+        ['1951', '파리조약(ECSC) 제65·66조 — 석탄·철강에서 시작'],
+        ['1957', '로마조약 제85·86조 — 오늘의 TFEU 제101·102조'],
+        ['1989', '결합규정 4064/89 — 결합을 사전심사로 분리'],
+        ['2004', '규정 1/2003 현대화 · EUMR 139/2004 (SIEC 기준)'],
+        ['2014', '손해배상 지침 2014/104/EU — 사적 집행 정비'],
+        ['2022', 'DMA 2022/1925 · FSR 2022/2560 — 사전규제와 보조금 심사'],
+        ['2026', '배제적 남용 지침(9-03) · 새 기업결합 지침(12-07, 2027-01-01 신고분부터)']
+      ],
+      feat: [
+        '과징금은 전 세계 매출 10%가 상한이고, 실제 산정은 관련매출 → 심각성 → 억지력 → 가중감경 → 상한의 5단계다.',
+        '사내변호사 특권을 인정하지 않는다(*Akzo Nobel*, 2010). 같은 문서가 미국·영국에서는 보호되고 EU 조사에서는 압수된다.',
+        '사건 선택 재량이 넓고, 최근 대형 사건의 과징금은 실체보다 증거·절차 문제로 취소·감액됐다(Intel, Qualcomm).',
+        'DMA라는 별도 사전규제 트랙이 있다. 문지기 지정과 6조 의무 위반은 경쟁법과 별개로 과징금이 부과된다.'
+      ]
+    },
+    {
+      id: 'us', model: 'jud', modelTag: '사법집행',
+      one: '행정기관은 원고이고, 최종 판단은 배심원이 한다. 제재의 중심은 형사 벌금·3배 배상·화해금이다.',
+      law: '셔먼법 제1·2조 · 클레이튼법 · FTC법 제5조 · HSR법',
+      agency: 'DOJ 반독점국 · FTC · 주 법무장관',
+      ms: [
+        ['1890', '셔먼법 — 제1조 합의, 제2조 독점화'],
+        ['1914', '클레이튼법·FTC법 — 3배 배상과 연방거래위원회'],
+        ['1976', 'HSR법 — 신고·대기(정지효) 도입'],
+        ['2023', '결합 지침 개정 — 점유율·집중도 중심으로 전환'],
+        ['2024', '*Loper Bright* — Chevron 존중 폐기, 기관 해석의 구속력 약화'],
+        ['2026', '*Trump v. Slaughter* — FTC 독립성 판례(Humphrey’s Executor) 폐기']
+      ],
+      feat: [
+        '행정 과징금이 없다. 대신 3배 배상·옵트아웃 집단소송·광범위한 증거개시가 사적 집행을 강하게 만든다.',
+        '형사는 셔먼법 위반에 집중된다. 법인 $1억, 개인 $100만·10년이 법정형이고, 대체벌금은 이익의 2배까지 간다.',
+        '사내변호사 특권을 인정한다(*Upjohn*, 1981). 다만 범죄·사기 예외와 문서 작성 목적을 따진다.',
+        '합리의 원칙과 당연위법이 공존한다. 최근에는 법원이 집행기관의 법 해석을 존중하지 않는 방향으로 움직였다.'
+      ]
+    },
+    {
+      id: 'de', model: 'adm', modelTag: '행정집행 · 일반법원 불복',
+      one: '연방카르텔청이 처분하고, 불복은 행정법원이 아니라 뒤셀도르프 고등법원 카르텔재판부가 맡는다.',
+      law: 'GWB(제한경쟁방지법) · §298 StGB(입찰담합)',
+      agency: '연방카르텔청 + 주 카르텔청 · 불복은 고등법원 카르텔재판부 전속',
+      ms: [
+        ['1957', 'GWB 제정 (1958 시행) — 질서자유주의의 틀'],
+        ['2005', '7차 개정 — 과징금·이익환수 정비, 소액 사건 기준'],
+        ['2017', '9차 개정 — 디지털 시장·거래가액 기준 도입'],
+        ['2021', '10차 개정(GWB-Digitalisierung) — §19a·§81c, 상대적 지배력'],
+        ['2023', '11차 개정(Wettbewerbsdurchsetzungsgesetz) — 집행 강화'],
+        ['2026', '§34 이익환수 첫 적용(Amazon, 약 5,880만 유로) · 12차 개정안은 미시행']
+      ],
+      feat: [
+        '남용에 “시장을 초월한 중요성”(§19a)과 상대적 시장지배력(§20)이라는 별도 축이 있다. 한국의 어떤 제도와도 대응하지 않는다.',
+        '과징금 상한은 §81c에 있고, 그룹 전 세계 매출 10%다. 이익환수(§34)가 병행될 수 있다.',
+        '카르텔은 비형사이고, 형사 리스크는 입찰담합(§298 StGB, 5년 이하)에 집중된다.',
+        '사내변호사 특권을 인정하지 않는다. EU와 같은 방향이라 다관할 문서 관리가 갈린다.'
+      ]
+    },
+    {
+      id: 'uk', model: 'tri', modelTag: '이원 · 심판소',
+      one: 'CMA가 조사·처분하지만, 항소와 사적 청구는 CAT가 사실심으로 전면 재심리한다.',
+      law: '경쟁법 1998(CA98) · 기업법 2002(EA02) · 디지털시장·경쟁·소비자법 2024(DMCC)',
+      agency: '경쟁시장청(CMA) · 경쟁항소심판소(CAT)',
+      ms: [
+        ['1948', '독점·제한행위법(MRPC) — 전후 경쟁정책의 출발'],
+        ['1973', '공정거래법 — OFT·MMC, EU 가입'],
+        ['1998', 'CA98 — EU 제101·102조를 옮긴 제1·2장 금지 (2000 시행)'],
+        ['2002', 'EA02 — 카르텔 범죄·시장조사·CAT 설치'],
+        ['2013', 'ERRA — 부정성 요건 삭제, 2014 CMA 출범'],
+        ['2024', 'DMCC — SMS 사전규제(2025-01-01 시행)·소비자법 집행권']
+      ],
+      feat: [
+        'CAT는 “항소법원”이 아니라 사실심 재판소다. 사실과 법률을 전면 재심리하고 집단소송을 인가한다.',
+        '개인 카르텔 범죄(EA02 §188)는 5년 이하·무제한 벌금이지만, 실제 유죄 선고는 드물다. 위협의 크기는 과징금·이사자격박탈·민사배상으로 설명해야 맞다.',
+        'DMCC가 소비자법 집행권과 SMS 사전규제를 CMA에 직접 부여했다. 위법 판단 없이 시장 구조를 바꿀 수 있다.',
+        '영국 자격 사내변호사의 특권은 인정된다. EU 조사와 문서 취급이 갈리는 지점이다.'
+      ]
+    },
+    {
+      id: 'fr', model: 'adm', modelTag: '행정집행 · 사법·행정 이원',
+      one: '한 기관에 두 법원이다. 담합·남용은 파리 항소법원, 결합은 국참사원이 심사한다.',
+      law: '상법전 L.420-1·L.420-2 · L.430-1 이하(결합) · L.442-1(불균형 거래조건)',
+      agency: '경쟁청(Autorité de la concurrence) · DGCCRF · 경제재정부',
+      ms: [
+        ['1945', '오르도낭스 45-1483 — 전후 물가통제'],
+        ['1986', '오르도낭스 86-1243 — 가격자유화, 경쟁위원회 창설'],
+        ['2001', 'loi NRE — 경제적 종속 남용 명문화'],
+        ['2008', 'loi LME — 경쟁청 출범, 결합 심사 이관'],
+        ['2015', 'loi Macron — 합의절차(transaction) 도입'],
+        ['2026', '결합 문턱 상향(9-01 시행) · 사내변호사 비밀유지(2027-01-01 시행)']
+      ],
+      feat: [
+        '개인 직접 형사처벌이 있다(L.420-6, 4년 이하·€7.5만 이하). 전속고발제가 없어 검사가 독자적으로 기소할 수 있다.',
+        '합의절차(transaction)가 과징금 감액의 실질 인센티브다. 다만 항소권 포기와 맞바꾸는 전략이 된다.',
+        '행정심판 전치가 없어 경쟁청 결정에 곧바로 항소한다. 결합 결정은 국참사원으로 가는 별도 트랙이다.',
+        '사내변호사 특권은 2027년부터 제한적으로 인정된다. EU·형사·조세 조사에는 원용할 수 없다.'
+      ]
+    },
+    {
+      id: 'jp', model: 'adm', modelTag: '행정집행 · 법원 직행',
+      one: '심판절차 없이 곧바로 도쿄지방법원이다. 조사 단계의 증거가 곧 승패다.',
+      law: '독점금지법(1947) · 스마트폰 소프트웨어 경쟁촉진법(2024) · 取適法(2026 시행)',
+      agency: '공정거래위원회(公正取引委員会) — 2015년 심판제도 폐지',
+      ms: [
+        ['1947', '독금법 제정 — 미국법 모델, 공정거래위원회 설치'],
+        ['1977', '과징금(課徴金) 제도 도입 — 카르텔·입찰담합'],
+        ['2005', '과징금 인상(제조업 10%) · 자진신고 감면제도 도입'],
+        ['2013', '개정 — 심판제도 폐지, 도쿄지방법원 전속 1심(2015 시행)'],
+        ['2019', '조사협력 감산제도 · 산정기간 10년 · 판별절차(2020 시행)'],
+        ['2024', '스마트폰법 — OS·앱스토어·브라우저 사전규제(2025-12-18 시행)']
+      ],
+      feat: [
+        '카르텔은 “부당한 거래제한”(형사·과징금 10%), 수직 제한은 “불공정한 거래방법”(원칙적 과징금 없음)으로 트랙이 갈린다.',
+        '과징금은 판매액 기준 산정률(제조업 10%, 소매 3%, 도매 2%)이다. 스마트폰법은 20%, 10년 내 재위반은 30%다.',
+        '실질적 증거법칙이 없고 1심이 곧 사실심이다. 조사 단계의 자료 제출과 진술이 최종 결론을 좌우한다.',
+        '사내변호사 특권은 인정되지 않는다. 2019년 도입된 판별절차가 압수·열람을 제한하는 대체 장치다.'
+      ]
+    },
+    {
+      id: 'cn', model: 'adm', modelTag: '행정집행 · 2심이 최종',
+      one: '행정집행이지만 2심이 곧 최종이다. 결합은 재검토 전치를 건너뛰면 각하된다.',
+      law: '반독점법(2007 제정·2022 개정) · 2024 결합 신고기준 · 2026 수직적 합의 안전항',
+      agency: '시장감독관리총국(SAMR) 국가반독점국',
+      ms: [
+        ['1993', '반부정경쟁법 — 불공정경쟁·영업비밀 규제'],
+        ['2007', '반독점법 통과 (2008-08-01 시행) — 3대 금지 + 행정독점'],
+        ['2018', '3부처 집행권을 SAMR로 통합'],
+        ['2022', '개정 — 과징금·개인 책임·안전항·축조 규제 (2022-08-01 시행)'],
+        ['2024', '결합 신고기준(120억/40억/8억 위안) · 공평경쟁심사조례'],
+        ['2026', '수직적 합의 안전항(02-01 시행) · 기업결합 호출권(call-in)']
+      ],
+      feat: [
+        '과징금은 전년도 매출 1~10%이고, 특별히 엄중한 경우 2~5배 가중되어 최대 50%까지 간다. 매출이 없으면 500만 위안 이하다.',
+        '행정독점(행정기관의 시장 개입)과 공평경쟁심사라는 별도 트랙이 있다. 경쟁법이 “사업자”만 규율한다는 인상과 다르다.',
+        '개인 책임이 명문화되어 있다. 법정대리인·책임자·직접 책임자에게 100만 위안 이하의 벌금이 간다.',
+        '반독점법 위반 자체에는 형사처벌이 없다. 입찰담합은 형법 제223조(串通投标罪)가 별도로 규율한다.'
+      ]
+    },
+    {
+      id: 'tw', model: 'adm', modelTag: '행정집행 · 사전 허가',
+      one: '공동행위는 원칙 금지·예외 사전 허가이고, 형사는 시정명령 불이행 뒤에야 열린다.',
+      law: '공평교역법(公平交易法, 1991 제정·2017 최종 개정)',
+      agency: '공평거래위원회(公平交易委員會) — 7인 합의제 독립기관',
+      ms: [
+        ['1991', '공평교역법 공포 (1992-02-04 시행)'],
+        ['1999', '개정 — “선행정 후사법(先行政後司法)” 도입'],
+        ['2002', '결합을 사전 허가제에서 사전 신고 이의제로 전환'],
+        ['2015', '전면개정 — 독점·공동행위 매출 10% 과징금, 행정심판 폐지'],
+        ['2017', '결합 심사 대기기간을 역일에서 영업일로 전환'],
+        ['2026', '결합 문턱·독점사업 기준 상향 · 생성형 AI 정책성명']
+      ],
+      feat: [
+        '과징금 10%는 독점·공동행위에만 적용된다. 기준은 전 세계 매출이 아니라 그 사업의 직전 회계연도 영업수익 총액이다.',
+        '형사는 “위반”이 아니라 “시정명령 불이행”이 구성요건이다. 2단계 구조라 형사 진입이 늦다.',
+        '반트러스트 기금을 두고 과징금의 30%를 적립한다. 제보 포상금은 최고 1억 대만달러까지 올라갔다.',
+        '지식재산법원이 표준필수특허·FRAND 사건의 사실심을 맡는다. 한국의 서울고등법원 전속과 대비된다.'
+      ]
+    },
+    {
+      id: 'au', model: 'tri', modelTag: '이원 · 법원 소송',
+      one: 'ACCC는 처분권이 없고 법원의 원고다. 결합만 2026년부터 행정 모델로 바뀌었다.',
+      law: '경쟁소비자법 2010(CCA) — 무역관행법 1974에서 개칭',
+      agency: 'ACCC · CDPP(형사 기소) · 호주경쟁심판소',
+      ms: [
+        ['1974', '무역관행법 — 경쟁 제한 금지, 경쟁심판소 설치'],
+        ['1995', '국가경쟁정책 개혁 — 공기업·주정부에 경쟁원리'],
+        ['2010', '경쟁소비자법으로 개칭 — 소비자법 통합'],
+        ['2017', '제46조를 “목적 또는 효과” 기준으로 전환'],
+        ['2024', '결합 제도 개혁법 — 의무·정지형 신고의 근거'],
+        ['2026', '의무·정지형 결합 신고(01-01) · 민사 과징금 2배(03-28)']
+      ],
+      feat: [
+        '민사와 형사가 병존하고, 법인도 형사 벌금 대상이다. 개인은 징역 10년까지 간다.',
+        '“담합 시도”만으로도 민사 책임이 성립한다(ANZ, 2019). 합의가 완성되지 않아도 과징금이 나온다.',
+        '2026년부터 결합 심사의 사실심이 법원에서 ACCC로 옮겨졌다. 연방법원은 법률심과 과징금 소송만 맡는다.',
+        '과징금 상한은 A$1억·이익 3배·조정 매출 30% 중 최대다. 2026-03-27 이전 행위에는 A$5,000만이 적용된다.'
+      ]
+    },
+    {
+      id: 'in', model: 'adm', modelTag: '행정집행 · 3심 구조',
+      one: 'CCI가 처분하고 NCLAT·대법원으로 이어지는 3심 구조다. 결합에는 거래가액 축이 더해졌다.',
+      law: '경쟁법 2002 (2023 개정) · 결합규정 2024',
+      agency: '인도경쟁위원회(CCI) · 조사총장(DG) · NCLAT',
+      ms: [
+        ['1969', 'MRTP법 — 대기업 확장의 행정 허가'],
+        ['2002', '경쟁법 제정 — 반경쟁 합의·남용·결합의 세 축'],
+        ['2009', '제3·4조 시행 — CCI 가동'],
+        ['2023', '개정 — 거래가액 기준·심사기간 단축·합의·확약·감면 플러스'],
+        ['2024', '과징금 지침(30% 출발점) · 거래가액 기준(09-10 시행)'],
+        ['2026', '디지털 경쟁법은 2026-12-09 현재 미제출']
+      ],
+      feat: [
+        '과징금 법정 상한은 평균 총매출의 10%다. 다만 2024년 지침의 출발점은 평균 관련매출의 30%이고, 카르텔은 이익 3배 또는 매출 10% 중 큰 값이다.',
+        '위반 자체에는 형사처벌이 없다. CCI 명령 불이행에만 형사 책임(3년 이하)이 붙는다.',
+        '결합 심사 기한이 짧고 거래가액 기준이 더해져, 매출이 작은 기술·인공지능 거래도 심사 대상이 된다.',
+        '법원이 과징금 기준을 여러 차례 다시 그었다(Excel Crop Care의 관련매출, Google Play의 7% 재산정).'
+      ]
+    },
+    {
+      id: 'ca', model: 'tri', modelTag: '이원 · 심판소',
+      one: '경쟁국은 조사만 하고 과징금을 매기지 못한다. 금전제재는 경쟁심판소가, 징역은 법원이 정한다.',
+      law: '경쟁법(Competition Act, R.S.C. 1985, c. C-34) — 2022·2023·2024·2026년 개정',
+      agency: '경쟁국(Competition Bureau) · 경쟁심판소 · 연방검찰청(PPSC)',
+      ms: [
+        ['1889', '결합조사법(Combines Investigation Act) — 세계에서 가장 오래된 계보'],
+        ['1986', '현행 경쟁법 — 형사 규율과 민사 심사를 한 법에'],
+        ['2009', '개정 — 카르텔 3유형 당연위법, 민사 협정(제90.1조)'],
+        ['2022', 'C-19 — 카르텔 벌금 상한 폐지·임금고정 금지 (2023-06-23 시행)'],
+        ['2023', 'C-56 — 결합 효율성 항변 폐지·AMP 상한 인상'],
+        ['2024', 'C-59 — 구조적 추정·사적 청구 확대 (2025-06-20 시행)']
+      ],
+      feat: [
+        '카르텔 벌금은 법정 상한이 없고 법원 재량이다(2023-06-23 시행). 남용 AMP는 C$2,500만 또는 이익 3배·매출 3% 중 최대다.',
+        '개정 시행일이 일곱 갈래로 나뉜다. 행위 시점과 절차 개시 시점을 나누지 않으면 구법과 신법을 뒤섞는다.',
+        '사적 청구권이 넓어져 집단소송 리스크가 커졌다. AMP와 이익 배분은 층이 다르다.',
+        '사내변호사를 포함한 solicitor-client privilege가 인정된다.'
+      ]
+    },
+    {
+      id: 'sg', model: 'tri', modelTag: '이원 · 자발적 신고',
+      one: '신고 의무가 없는 대신, 언제든 직권조사해 결합을 되돌릴 수 있다.',
+      law: '경쟁법 2004(Competition Act 2004) — 2025년 개정 반영',
+      agency: 'CCCS(경쟁소비자위원회) · CAB(경쟁항소위원회) · 고등법원',
+      ms: [
+        ['2004', '경쟁법 제정 — 세 금지(s.34·s.47·s.54)'],
+        ['2006', '시행 (01-01) — 형사처벌 없는 행정 모델'],
+        ['2018', '소비자공정거래법 집행 승계 — CCS에서 CCCS로'],
+        ['2025', '개정 — 제품안전·계량 업무 이관 (07-01 시행)'],
+        ['2026', '새 결합절차 지침 시행 (05-01)']
+      ],
+      feat: [
+        '형사처벌이 없다. 개인은 “undertaking”일 때만 과징금 대상이 된다.',
+        '과징금 상한은 전 세계가 아니라 싱가포르 매출의 10%이고, 위반 연도마다 계산해 최대 3년치다.',
+        '결합은 임의 신고지만, 개입 지표(점유율 40%·CR3 70%)를 넘으면 직권으로 본다. “신고하지 않았다”가 방어가 되지 않는다.',
+        '리니언시가 면제·100%·50%의 세 층으로 정교하다. marker와 leniency plus가 함께 운용된다.'
+      ]
+    },
+    {
+      id: 'br', model: 'adm', modelTag: '행정집행 · 조사·심판 분리',
+      one: '사무총국이 조사하고 행정심판소가 심판한다. 사전심사·정지효·합의종결의 나라다.',
+      law: '경제방어법(Lei 12.529/2011) · 경제범죄법(Lei 8.137/1990)',
+      agency: 'CADE(사무총국 SG · 행정심판소 Tribunal · 경제국 DEE) · 연방검찰',
+      ms: [
+        ['1994', 'Lei 8.884 — CADE와 사전심사, 카르텔 행정제재'],
+        ['2011', 'Lei 12.529 제정 — 사무총국 신설 (2012-05-29 시행)'],
+        ['2012', '정지효 있는 사전심사 정착'],
+        ['2025', '합의종결(TCC) 77건 — 전년의 12배'],
+        ['2026', '결합신고 규칙 개정 착수 (09 의견수렴)']
+      ],
+      feat: [
+        '과징금의 분모는 회사 전체가 아니라 “위반이 발생한 사업분야” 매출이다. 상한은 20%, 재범이면 두 배다.',
+        '조사(사무총국)와 심판(행정심판소)이 분리되어 있다. 사무총국 단계의 협력이 TCC 감액에 유리하다.',
+        '개인 형사처벌(2~5년)이 경제범죄법에 병존한다. 리니언시는 행정 제재만 면제한다.',
+        '사내변호사 문서는 원칙적으로 특권 보호되지 않는다. 내부 조사 보고서도 제출될 문서로 전제해야 한다.'
+      ]
+    },
+    {
+      id: 'id', model: 'adm', modelTag: '행정집행 · 사후 신고',
+      one: '거래를 먼저 끝내고 30영업일 안에 신고한다. 불복 1심은 행정법원이 아니라 상사법원이다.',
+      law: '독점금지 및 불공정경쟁 방지법(UU 5/1999) — 일자리법(UU 6/2023) 개정 반영',
+      agency: 'KPPU(경쟁감독위원회) · 상사법원(Pengadilan Niaga) · 대법원',
+      ms: [
+        ['1999', 'UU 5/1999 제정 — 수하르토 체제 이후 경쟁법 도입'],
+        ['2000', '시행 (03-05)'],
+        ['2020', '일자리법(UU 11/2020 → UU 6/2023) — 과징금·결합 기준 정비'],
+        ['2021', '정부규정 44/2021 — 과징금 산정 기준'],
+        ['2023', 'KPPU 규정 3/2023 — 결합 신고 기준'],
+        ['2025', '사니(Sany) 사건 — 사상 최대 과징금 Rp4,490억']
+      ],
+      feat: [
+        '과징금은 관련시장 순이익의 50% 또는 관련시장 매출의 10% 중 하나다. KPPU가 사안별로 유리한 기준을 고른다.',
+        '리니언시 제도가 없다. 자진신고로 과징금을 면제받는 통로가 법에 없고, 2026년 3차 개정안이 도입을 제안했다.',
+        '불복하려면 과징금의 최대 20%를 은행보증으로 넣어야 한다. 큰 사건일수록 항소 자체의 비용이 결정된다.',
+        '형사 제재는 법원이 부과한다. 벌금 Rp25억~1,000억 또는 대체구금 6개월이다.'
+      ]
+    },
+    {
+      id: 'vn', model: 'adm', modelTag: '행정집행 · 사전 신고',
+      one: '2019년에 사전신고로 바꿨다. 점유율 20%, 두 단계 심사, 2026년의 정액 과징금.',
+      law: '경쟁법 2018(Law 23/2018/QH14) · 시행령 35/2020 · 제재 시행령 75/2019·102/2026',
+      agency: 'VCC(국가경쟁위원회, 산업통상부 산하) · 인민법원',
+      ms: [
+        ['2004', '경쟁법 — 점유율 30% 초과 금지의 단순 구조'],
+        ['2018', '경쟁법 전면 개정 — 네 개 문턱·두 단계 심사'],
+        ['2019', '시행 (07-01)'],
+        ['2023', 'VCC 출범 (04-01) — 조사·심사·결정·제재 단일 창구'],
+        ['2026', '제재 시행령 102 — 미신고·건너뛰기 클로징 정액 과징금(05-20)'],
+        ['2026', '결의 66.18 — 신고 문턱 두 배 (07-01~2027-02-28 한시)']
+      ],
+      feat: [
+        '과징금은 관련시장 매출의 10%다. 미신고 집중은 5%, 조건 위반은 1~3%다.',
+        '점유율 축은 신고 문턱 20%, 지배력 기준 30%다. 두 숫자를 혼동하면 거래 일정과 신고 판단이 모두 어긋난다.',
+        '형법 제217조가 별도로 형사처벌한다. 개인은 5년 이하, 법인은 벌금·영업정지다.',
+        '리니언시는 1순위 면제·2순위 60%·3순위 40%이고, 세 명까지만 혜택을 받는다.'
+      ]
+    }
+  ],
+
+  checks: [
+    {
+      id: 'merger', no: 'A', em: '🤝', title: '다국적 기업결합 신고',
+      lede: '같은 거래가 관할마다 다른 축에 걸립니다. 신고 의무·정지효·역치 미달 거래·외국인투자심사를 한 달력에 놓고 봅니다.',
+      items: [
+        '**관할 성립부터 다시 계산한다.** 매출 기준(EU 50억/2.5억 유로, 한국 3,000억/300억 원+거래가액 6,000억 원, 중국 120억/40억/8억 위안, 브라질 R$7.5억/7,500만, 캐나다 C$9,300만), 거래가액 기준(미국 HSR, 인도 2024, 독일 12차 개정안은 미시행), 점유율 기준(베트남 20%)이 서로 다르다. 한 축이 걸리지 않아도 다른 축이 건다.',
+        '**정지효를 확인한다.** EU·미국·한국·독일·중국·캐나다·호주(2026년부터)는 클로징 전 신고와 대기가 필요하다. 영국·싱가포르는 임의 신고지만 call-in이 있어 “신고하지 않았다”가 방어가 되지 않는다. 인도네시아는 사후 30영업일 신고다.',
+        '**역치 미달 거래를 따로 본다.** 2024년 *Illumina/Grail* 이후 EU 제22조 회부는 회원국에 국내 관할이 있을 때만 가능하다. 대신 회원국의 직권 개시(call-in)와 *Towercast*의 제102조 사후 통제가 경로로 남았다.',
+        '**외국인투자심사·보조금 심사를 달력에 넣는다.** EU FSR, 미국 CFIUS, 각국의 외국인투자 심사는 경쟁법 신고와 관문·기준·기밀 유지 의무가 다르다. 같은 거래가 두 관문에서 다른 질문을 받는다.',
+        '**신고 전 통합행위(gun-jumping)를 막는다.** 가격·고객·인사 정보의 교환, 통합 계획의 공유가 문제 된다. EU는 전 세계 매출 10%까지 과징금을 매길 수 있고, 위반 시 거래가 무효가 될 수 있다.',
+        '**다관할 서술의 일관성을 지킨다.** 같은 사실을 관할마다 다르게 쓰면 신뢰가 깨진다. 한 관할에 제출한 자료와 진술은 다른 관할의 증거가 된다.'
+      ]
+    },
+    {
+      id: 'cartel', no: 'B', em: '🕵️', title: '글로벌 카르텔 리니언시',
+      lede: '리니언시는 관할별로 따로 신청하고 따로 순위를 받습니다. 특권의 비대칭이 신청 순서를 정합니다.',
+      items: [
+        '**순위는 관할별로 따로다.** EU의 1순위가 미국 DOJ의 marker를 보장하지 않는다. 관할별 신청 요건·시점·순위 확보 방법을 표로 만들어 분 단위로 관리한다.',
+        '**신청 순서를 특권 기준으로 정한다.** 미국·영국은 사내변호사 특권을 인정하지만 EU·독일·프랑스(2027년 전)는 불인정이다. EU 조사가 먼저 들어오면 미국에서 보호되던 문서가 EU에 제출된다. 그래서 조사 대응 순서를 미국 → 영국 → EU로 짠다.',
+        '**리니언시는 행정 제재만 면제한다.** 민사 배상(3배 배상·집단소송)과 형사 책임은 별도다. 미국·캐나다·호주·영국·프랑스·베트남·브라질은 개인 형사 리스크가 있다.',
+        '**감면 플러스와 협력 감경을 함께 설계한다.** 영국·인도·싱가포르의 leniency plus, 브라질의 합의종결(TCC), 베트남의 3명 제한은 신청 시점과 순서를 더 예민하게 만든다.',
+        '**개인 리스크를 계산한다.** 미국 10년, 캐나다 14년, 호주 10년, 영국 5년, 프랑스 4년, 베트남 5년이다. 출국과 인도(extradition), 인터뷰 응답이 임원의 실제 노출을 정한다.',
+        '**진술의 일관성을 지킨다.** 한 관할에서 한 구두 진술이 다른 관할의 증거로 쓰인다. 인터뷰 전에 사실관계표를 하나로 고정하고, 관할별 방어선과 충돌하지 않는지 검토한다.'
+      ]
+    },
+    {
+      id: 'digital', no: 'C', em: '📱', title: '디지털 플랫폼 규제 대응',
+      lede: '사전규제와 사후 남용이 겹칩니다. 같은 행위가 두 트랙에서 다른 이름으로 문제 되고, 한 트랙의 결정이 다른 트랙의 증거가 됩니다.',
+      items: [
+        '**사전규제와 사후 남용을 나눠 본다.** EU DMA(문지기 지정·6조 의무), 영국 DMCC의 SMS, 일본 스마트폰법이 대표적인 사전규제 트랙이다. 위법성 판단 없이 의무와 행동요강이 붙는다. 중국은 반독점법 개정의 디지털 조항과 플랫폼 지침으로 대응하지만, 사전규제라기보다 사후 집행의 강화다.',
+        '**이중 제재 가능성을 계산한다.** EU는 DMA와 제102조를 병행하고(AdTech), 영국은 SMS와 CA98, 일본은 스마트폰법과 독금법을 병행한다. 한 트랙의 사실 인정이 다른 트랙에서 불리하게 쓰인다.',
+        '**자사 우대 기준의 차이를 안다.** EU *Google Shopping*은 *Bronner* 요건과 반사실 분석을 요구하지 않는다. 미국은 *Trinko* 이후 거래거절에 보수적이다. 같은 행위의 결론이 갈린다.',
+        '**결합과 “역치 미달” 인수를 본다.** 데이터·기술 기업 인수는 매출 기준을 통과하지 못한다. call-in, 거래가액 기준, 제22조 회부가 보완 장치다.',
+        '**지배력 판단의 요소가 바뀐다.** 데이터 접근성, 네트워크 효과, 규모·범위의 경제, 전환비용, 생태계 결합, 컴퓨팅 능력이 점유율을 대체하거나 보완한다.',
+        '**관할 충돌을 살핀다.** 역외 적용, 산업정책, 규제의 상호 인정이 겹친다. 한 관할의 준수가 다른 관할의 위반이 될 수 있다(예: 자기 선호 금지와 계약·특허 구조).'
+      ]
+    }
+  ],
+
+  next: [
+    { tab: 'os', em: '🧭', ko: 'OS 지도' },
+    { tab: 'cross', em: '📊', ko: '횡단 비교' },
+    { tab: 'case', em: '⚡', ko: '케이스' },
+    { tab: 'radar', em: '📡', ko: '2026 레이더' }
+  ]
+};
+
 /* ══════════════════════════════════════════════════════════════
    해외 경쟁법 스튜디오 — 화면 로직 (Pickle UI · 판 3.0)
    데이터(CLS·TB_BOOKS)와 저장 키는 판 2.0 그대로 보존한다.
@@ -2542,6 +3056,7 @@ window.__CAB = {
   var BOOKS = ['eu', 'us', 'de', 'uk', 'fr', 'jp', 'cn', 'tw', 'au', 'in', 'ca', 'sg', 'br', 'id', 'vn'];
   var EXT = [];
   var BOOK_TABS = [
+    { id: 'intro', em: '🌐', ko: '개관', sub: '글로벌 경쟁법 마일스톤 · 법제 비교', intro: true },
     { id: 'eu', em: '🇪🇺', ko: 'EU' }, { id: 'us', em: '🇺🇸', ko: '미국' },
     { id: 'de', em: '🇩🇪', ko: '독일' }, { id: 'uk', em: '🇬🇧', ko: '영국' },
     { id: 'fr', em: '🇫🇷', ko: '프랑스' }, { id: 'jp', em: '🇯🇵', ko: '일본' },
@@ -2625,7 +3140,7 @@ window.__CAB = {
   function glReset() { GLUSED = {}; }
 
   var S = {
-    tab: 'eu', group: 'books', lastTool: 'os', theme: 'auto', sheet: '',
+    tab: 'intro', group: 'books', lastTool: 'os', theme: 'auto', sheet: '',
     book: {}, osJur: 'kr', osExp: '', osView: 'card', osHide: {}, osOpen: '',
     crossIssue: 'merger', crossSel: {}, matView: 'card', crossDiff: false,
     caseId: 'a', caseJur: 'us', track: 'admin', courtJur: 'kr',
@@ -2657,9 +3172,10 @@ window.__CAB = {
   function ssSet(k, v) { try { window.sessionStorage.setItem(k, v); } catch (e) {} }
   function isBm(id) { return ls('bookmark_' + id) === '1'; }
   function noteOf(id) { return ls('note_' + id) || ''; }
-  function flagOf(id) { return (B[id] && B[id].flag) || FLAG[id] || '🌐'; }
-  function jname(id) { return (B[id] && B[id].ko) || (J[id] && J[id].ko) || id; }
+  function flagOf(id) { if (id === 'intro') return '🌐'; return (B[id] && B[id].flag) || FLAG[id] || '🌐'; }
+  function jname(id) { if (id === 'intro') return '개관'; return (B[id] && B[id].ko) || (J[id] && J[id].ko) || id; }
   function isBookTab(t) { return t === 'ext' || BOOKS.indexOf(t) >= 0; }
+  function isIntroTab(t) { return t === 'intro'; }
   function tabOfBook(j) { return EXT.indexOf(j) >= 0 ? 'ext' : j; }
   function jbadge(id) {
     return '<span class="jbadge"><span class="fl">' + flagOf(id) + '</span>' + esc(jname(id)) + '</span>';
@@ -2993,6 +3509,113 @@ window.__CAB = {
     return h;
   }
 
+  /* ── 00. 개관 ────────────────────────────────────────── */
+  var INTRO_SECLABEL = ['Ⅰ 세계 경쟁법의 세 모델', 'Ⅱ 관할별 법제 마일스톤', 'Ⅲ 다국적 실무 체크리스트'];
+
+  function introView() {
+    var N = window.CLS_INTRO;
+    if (!N) return '<div class="empty">개관 데이터를 찾지 못했습니다.</div>';
+    var bi = 0;
+    function blk(tag, inner, si, cls) {
+      var id = 'b--1-' + si + '-' + (bi++);
+      return '<' + tag + ' id="' + id + '"' + (cls ? ' class="' + cls + '"' : '') + '>' + inner + '</' + tag + '>';
+    }
+    var h = '';
+
+    /* 표지 */
+    h += '<section class="card intro-hero">' +
+      '<div class="ih-eyebrow"><span class="dot"></span>00 · 개관</div>' +
+      '<h1>개관</h1>' +
+      '<p class="ih-en">' + esc(N.en) + ' · 글로벌 경쟁법 마일스톤 · 법제 비교</p>' +
+      '<p class="ih-dek">' + esc(N.dek) + '</p>' +
+      '<div class="ih-stats">' + N.stats.map(function (s) { return '<span>' + esc(s) + '</span>'; }).join('') + '</div>' +
+      '<div class="ih-jump">' + N.sections.map(function (s) {
+        return '<button data-act="jump" data-id="' + s.id + '"><b>' + s.no + '</b>' + esc(s.name) + '</button>';
+      }).join('') + '</div>' +
+      '</section>';
+
+    /* Ⅰ. 세 가지 모델 */
+    h += '<section class="iv-sec" id="iv-1">' +
+      '<h4 class="iv-h"><span class="no">Ⅰ</span>세 가지 모델 — 누가 판단하고 누가 제재하는가</h4>' +
+      '<div class="prose">' +
+      blk('p', md('경쟁법은 나라마다 조문이 비슷해 보입니다. 그러나 **누가 위법을 판단하고, 누가 어떤 제재를 매기며, 그 판단을 누가 다시 볼 수 있는지**는 크게 다릅니다. 이 배치를 먼저 알고 나면, 같은 금지 조문이 관할마다 다른 결론에 이르는 이유가 설명됩니다. 아래 세 모델은 조문의 계보가 아니라 **권한의 배치**로 나눈 것입니다.'), 0) +
+      blk('p', md('모델은 셋이지만 실제 관할은 섞여 있습니다. 독일·프랑스는 행정집행형이면서 불복이 일반법원·항소법원으로 가고, 브라질은 한 기관 안에서 조사국과 행정심판소가, 캐나다는 경쟁국과 경쟁심판소가 갈라져 있습니다. 분류는 출발점이고, 결정적인 것은 **사실심이 어디에 한 번 있는가**, 그리고 **제재가 어느 주머니에서 나오는가**입니다.'), 0) +
+      '</div>' +
+      '<div class="models">' + N.models.map(function (m) {
+        return '<article class="model m-' + m.k + '">' +
+          '<div class="iv-mt">' + esc(m.tag) + '</div>' +
+          '<div class="iv-mw">' + esc(m.who) + '</div>' +
+          blk('p', md(m.line), 0, 'iv-ml') +
+          '<dl class="iv-mf">' + m.rows.map(function (r) {
+            return '<div class="iv-mr" id="b--1-0-' + (bi++) + '"><dt>' + esc(r[0]) + '</dt><dd>' + md(r[1]) + '</dd></div>';
+          }).join('') + '</dl>' +
+          blk('p', md(m.note), 0, 'iv-mn') +
+          '</article>';
+      }).join('') + '</div>' +
+      '<p class="mini iv-lbl">관할별 비교 — 제정연도 · 집행기관 · 법정 상한 · 형사 · 사내변호사 특권</p>' +
+      '<div class="tbl-wrap hscroll iv-mwrap"><table class="data cols6 intro-tbl"><thead><tr>' +
+      N.table.head.map(function (c) { return '<th>' + esc(c) + '</th>'; }).join('') +
+      '</tr></thead><tbody>' + N.table.rows.map(function (r) {
+        return '<tr>' + r.map(function (c, i) {
+          return '<td data-label="' + esc(N.table.head[i]) + '"' + (i === 0 ? ' class="iv-jn stacked-hide"' : '') + '>' + md(c) + '</td>';
+        }).join('') + '</tr>';
+      }).join('') + '</tbody></table></div>' +
+      '<p class="tblhint">옆으로 밀면 6개 열이 모두 보입니다 →</p>' +
+      '<div class="card tight" style="margin-top:14px">' +
+      blk('ul', N.notes.map(function (n) { return '<li>' + md(n) + '</li>'; }).join(''), 0, 'iv-notes') +
+      '</div>' +
+      '</section>';
+
+    /* Ⅱ. 관할별 마일스톤 */
+    h += '<section class="iv-sec" id="iv-2">' +
+      '<h4 class="iv-h"><span class="no">Ⅱ</span>관할별 법제 마일스톤과 구조적 특징</h4>' +
+      '<div class="prose">' +
+      blk('p', md('관할마다 **대표 법률이 제정된 해**와 **최근 개정이 무엇을 바꿨는지**를 먼저 봅니다. 같은 “과징금 10%”라도 분모가 전 세계 매출인지, 관련시장 매출인지, 직전 회계연도 영업수익인지에 따라 금액이 열 배씩 달라집니다. 카드의 숫자는 법정 상한이고, 실제 부과는 각 관할의 산정 지침을 거칩니다.'), 1) +
+      '</div>' +
+      N.jurs.map(function (j) {
+        var en = (J[j.id] && J[j.id].en) || '';
+        return '<article class="card jurcard" id="iv-j-' + j.id + '">' +
+          '<header class="iv-jh"><span class="iv-fl">' + flagOf(j.id) + '</span>' +
+          '<div class="iv-jx"><h3>' + esc(jname(j.id)) + '</h3><span>' + esc(en) + '</span></div>' +
+          '<span class="iv-jm m-' + j.model + '">' + esc(j.modelTag) + '</span></header>' +
+          blk('p', md(j.one), 1, 'iv-jone') +
+          '<dl class="iv-jfact"><div><dt>대표 법률</dt><dd>' + esc(j.law) + '</dd></div>' +
+          '<div><dt>집행기관</dt><dd>' + esc(j.agency) + '</dd></div></dl>' +
+          '<p class="mini iv-jlbl">주요 마일스톤</p>' +
+          blk('ul', j.ms.map(function (m) {
+            return '<li><span class="iv-y">' + esc(m[0]) + '</span><span class="iv-x">' + md(m[1]) + '</span></li>';
+          }).join(''), 1, 'iv-ms') +
+          '<p class="mini iv-jlbl">실무상 두드러진 특징</p>' +
+          blk('ul', j.feat.map(function (f) { return '<li>' + md(f) + '</li>'; }).join(''), 1, 'iv-jfeat') +
+          '<button class="btn-sm iv-jgo" data-act="go" data-tab="' + j.id + '">' + esc(jname(j.id)) + ' 교과서 열기 →</button>' +
+          '</article>';
+      }).join('') +
+      '</section>';
+
+    /* Ⅲ. 다국적 실무 체크리스트 */
+    h += '<section class="iv-sec" id="iv-3">' +
+      '<h4 class="iv-h"><span class="no">Ⅲ</span>다국적 실무 체크리스트</h4>' +
+      '<div class="prose">' +
+      blk('p', md('기업결합·카르텔·디지털 플랫폼은 관할을 가로지르는 세 가지 대표 업무입니다. 아래 체크리스트는 “어느 관할이 걸리나”가 아니라 **어느 관할에서 무엇이 먼저 터지나**의 순서로 짜였습니다.'), 2) +
+      '</div>' +
+      N.checks.map(function (c) {
+        return '<article class="card chkcard">' +
+          '<div class="iv-ch"><span class="iv-ce">' + c.em + '</span><div><h3>' + c.no + ' · ' + esc(c.title) + '</h3><p>' + esc(c.lede) + '</p></div></div>' +
+          blk('ul', c.items.map(function (t) { return '<li>' + md(t) + '</li>'; }).join(''), 2, 'iv-chk') +
+          '</article>';
+      }).join('') +
+      '</section>';
+
+    /* 다음 */
+    h += '<section class="card iv-next"><div class="card-h"><span class="em">🧭</span><div><h2>이 개관 다음에</h2><p>축을 세웠으면, 관할을 나란히 놓거나 사건에 넣어 확인합니다.</p></div></div>' +
+      '<div class="chips tight">' + N.next.map(function (t) {
+        return '<button class="pill sm" data-act="go" data-tab="' + t.tab + '"><span class="em">' + t.em + '</span>' + esc(t.ko) + '</button>';
+      }).join('') + '</div>' +
+      '<p class="mini iv-foot">기준일 2026-12-09 · 교과서 15권과 도구 6종의 내용을 한 장에 모은 개관입니다. 수치의 근거와 시행일은 각 관할 교과서에서 확인하세요.</p></section>';
+
+    return h;
+  }
+
   /* ── 01. OS 지도 ─────────────────────────────────────── */
   function toolHead(no, em, title, dek) {
     return '<header class="thero"><div class="eyebrow">' + em + ' ' + no + ' · ' + esc(title) + '</div>' +
@@ -3294,7 +3917,7 @@ window.__CAB = {
   function segHTML() {
     var books = S.group === 'books';
     return '<div class="seg" role="group" aria-label="보기 그룹">' +
-      '<button data-act="group" data-g="books" aria-pressed="' + books + '"><span class="em">📚</span>관할 교과서<span class="n">' + BOOK_TABS.length + '</span></button>' +
+      '<button data-act="group" data-g="books" aria-pressed="' + books + '"><span class="em">📚</span>관할 교과서<span class="n">' + (BOOK_TABS.length - 1) + '</span></button>' +
       '<button data-act="group" data-g="tools" aria-pressed="' + (!books) + '"><span class="em">🧭</span>비교·실무 도구<span class="n">6</span></button>' +
       '</div>';
   }
@@ -3308,6 +3931,7 @@ window.__CAB = {
   }
 
   function stageHTML() {
+    if (S.tab === 'intro') return introView();
     if (S.tab === 'ext' || BOOKS.indexOf(S.tab) >= 0) return bookView(S.tab);
     if (S.tab === 'os') return osView();
     if (S.tab === 'cross') return crossView();
@@ -3320,7 +3944,7 @@ window.__CAB = {
 
   function paint(keep) {
     var y = window.pageYOffset;
-    S.group = isBookTab(S.tab) ? 'books' : 'tools';
+    S.group = (isBookTab(S.tab) || isIntroTab(S.tab)) ? 'books' : 'tools';
     document.body.setAttribute('data-kind', S.group === 'tools' ? 'tool' : 'book');
     $('#segwrap').innerHTML = segHTML() + chipsHTML();
     $('#stage').innerHTML = stageHTML();
@@ -3365,7 +3989,7 @@ window.__CAB = {
   function go(t) {
     if (!t) return;
     S.tab = t;
-    if (isBookTab(t)) S.group = 'books'; else { S.group = 'tools'; S.lastTool = t; }
+    if (isBookTab(t) || isIntroTab(t)) S.group = 'books'; else { S.group = 'tools'; S.lastTool = t; }
     ssSet('cls.tab', t);
     closeSheet();
     paint(false);
@@ -3373,8 +3997,11 @@ window.__CAB = {
 
   /* ── 바텀 시트 ───────────────────────────────────────── */
   function tocRows() {
-    var h = '<div class="sgroup">📚 관할 교과서 <span class="c">' + BOOK_TABS.length + '</span></div>';
+    var h = '<div class="sgroup">🌐 개관 <span class="c">1</span></div>';
+    h += '<button class="srow" data-act="go" data-tab="intro" aria-current="' + (S.tab === 'intro') + '"><span class="em">🌐</span><span class="tx"><b>개관</b><span>글로벌 경쟁법 마일스톤 · 법제 비교</span></span></button>';
+    h += '<div class="sgroup">📚 관할 교과서 <span class="c">' + (BOOK_TABS.length - 1) + '</span></div>';
     BOOK_TABS.forEach(function (t) {
+      if (t.intro) return;
       var j = t.id === 'ext' ? S.extJur : t.id;
       var bk = B[j];
       var sub = t.id === 'ext' ? '대만·호주·인도' : (bk ? displayTitle(bk) + ' · ' + bk.chapters.filter(function (c) { return c.kind === 'ch'; }).length + '장' : '');
@@ -3532,7 +4159,7 @@ window.__CAB = {
     a.sort(function (x, y) { return (y.ts || 0) - (x.ts || 0); });
     return a;
   }
-  function hlWhich() { return isBookTab(S.tab) ? curBook() : ''; }
+  function hlWhich() { return isIntroTab(S.tab) ? 'intro' : (isBookTab(S.tab) ? curBook() : ''); }
 
   function blockEl(node) {
     var el = node && node.nodeType === 3 ? node.parentNode : node;
@@ -3579,6 +4206,7 @@ window.__CAB = {
       if (m) { ci = parseInt(m[1], 10); si = parseInt(m[2], 10); }
     }
     var bk = B[b];
+    if (b === 'intro') return { b: b, ci: -1, si: si, ch: (INTRO_SECLABEL[si] || '개관'), sec: '' };
     if (bk) {
       if (ci >= 0 && bk.chapters[ci]) {
         ch = chLabel(bk.chapters[ci]);
@@ -3595,7 +4223,7 @@ window.__CAB = {
     if (!s || !s.rangeCount || s.isCollapsed) return null;
     var r = s.getRangeAt(0), stage = document.getElementById('stage');
     if (!stage || !stage.contains(r.commonAncestorContainer)) return null;
-    if (!isBookTab(S.tab)) return null;
+    if (!isBookTab(S.tab) && !isIntroTab(S.tab)) return null;
     var txt = String(s.toString()).replace(/\s+/g, ' ').trim();
     if (txt.length < 2) return null;
     if (!rangeParts(r).length) return null;
@@ -3713,9 +4341,11 @@ window.__CAB = {
     S.tab = tabOfBook(h.b);
     S.group = 'books';
     if (EXT.indexOf(h.b) >= 0) S.extJur = h.b;
-    var st = tst(h.b);
-    if (h.ci >= 0) { st.open[String(h.ci)] = true; st.ch = h.ci; ssSet('cls.tb.ch.' + h.b, String(h.ci)); }
-    else { st.open.front = true; st.ch = 'front'; }
+    if (h.b !== 'intro') {
+      var st = tst(h.b);
+      if (h.ci >= 0) { st.open[String(h.ci)] = true; st.ch = h.ci; ssSet('cls.tb.ch.' + h.b, String(h.ci)); }
+      else { st.open.front = true; st.ch = 'front'; }
+    }
     closeSheet();
     S.pendingScroll = '';
     paint(false);
@@ -4021,7 +4651,7 @@ window.__CAB = {
     D.JUR.forEach(function (j) { S.osHide[j.id] = false; S.crossSel[j.id] = true; S.radarSel[j.id] = true; });
     var t = ssGet('cls.tab');
     if (t === 'ext') { S.extJur = 'tw'; t = 'tw'; }
-    if (t && (isBookTab(t) || TOOL_TABS.some(function (x) { return x.id === t; }))) {
+    if (t && (isBookTab(t) || isIntroTab(t) || TOOL_TABS.some(function (x) { return x.id === t; }))) {
       S.tab = t;
       if (!isBookTab(t)) S.lastTool = t;
     }
