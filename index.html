@@ -4045,5 +4045,54 @@ window.__CAB = {
 })();
 
 </script>
+<script>
+/* GitHub Pages 같은 정적 호스팅에는 prompt: 스킴을 받아 주는 앱이 없다.
+   '수정 제안' 캡슐이 죽은 버튼이 되지 않도록, 복사 + 안내로 바꿔 둔다.
+   (피클 앱 안에서는 그대로 동작하도록 github.io 호스트에서만 켠다.) */
+(function () {
+  if (!/(^|\.)github\.io$/.test(location.hostname)) return;
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('#selbar a.pink') : null;
+    if (!a) return;
+    e.preventDefault();
+    var txt = '';
+    try { txt = String(window.getSelection()).trim(); } catch (err) {}
+    if (!txt) {
+      try { var s = JSON.parse(localStorage.getItem('cls.sel.last') || '{}'); txt = String(s.text || '').trim(); } catch (err) {}
+    }
+    var bar = document.getElementById('selbar');
+    if (bar) { bar.classList.remove('on'); bar.setAttribute('aria-hidden', 'true'); }
+    function say(msg) {
+      var t = document.getElementById('toast');
+      if (!t) { t = document.createElement('div'); t.id = 'toast'; t.className = 'toast'; document.body.appendChild(t); }
+      t.textContent = msg;
+      t.classList.add('on');
+      setTimeout(function () { t.classList.remove('on'); }, 2800);
+    }
+    if (!txt) { say('본문을 드래그한 뒤 다시 눌러 주세요'); return; }
+    function legacyCopy(text) {
+      try {
+        var ta = document.createElement('textarea');
+        ta.value = text; ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed'; ta.style.top = '-9999px'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, text.length);
+        var ok = document.execCommand('copy');
+        document.body.removeChild(ta);
+        return ok;
+      } catch (err) { return false; }
+    }
+    function copied() { say('수정 제안할 구절을 복사했습니다 — 피클에 붙여넣어 요청하세요'); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(copied, function () {
+        if (legacyCopy(txt)) copied(); else say('구절을 길게 눌러 복사해 주세요');
+      });
+    } else if (legacyCopy(txt)) {
+      copied();
+    } else {
+      say('구절을 길게 눌러 복사해 주세요');
+    }
+  }, true);
+})();
+</script>
 </body>
 </html>
