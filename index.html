@@ -4081,16 +4081,19 @@ window.__CAB = {
         return ok;
       } catch (err) { return false; }
     }
-    function copied() { say('수정 제안할 구절을 복사했습니다 — 피클에 붙여넣어 요청하세요'); }
+    var body = '해외 경쟁법 스튜디오 수정 제안\n\n- 구절: "' + txt + '"';
+    var issueUrl = 'https://github.com/93sangyong-glitch/Comp-Studio/issues/new?title=' +
+      encodeURIComponent('해외 경쟁법 스튜디오 수정 제안') +
+      '&body=' + encodeURIComponent(body);
+    function copied() { say('구절을 복사했어요 · GitHub Issue 창에서 Submit만 누르시면 바로 접수됩니다'); }
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(txt).then(copied, function () {
-        if (legacyCopy(txt)) copied(); else say('구절을 길게 눌러 복사해 주세요');
+        if (legacyCopy(txt)) copied();
       });
-    } else if (legacyCopy(txt)) {
-      copied();
     } else {
-      say('구절을 길게 눌러 복사해 주세요');
+      if (legacyCopy(txt)) copied();
     }
+    window.open(issueUrl, '_blank', 'noopener');
   }, true);
 })();
 </script>
